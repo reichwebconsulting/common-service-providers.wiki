@@ -1,0 +1,1 @@
+`reichwebconsulting/common-service-providers` is a library that provides a set of common ServiceProviderInterface implementations that I use repeatedly in my own projects. This library is designed to eliminate boilerplate resource and service initialization code, allow you to build objects via configuration, and move on with life.
